@@ -2421,7 +2421,7 @@ msgstr "警告: 有其他人在你之前先做了修改。請重新查看你做�
 
 #: versionutils/merging/forms.py:55
 msgid ""
-"Someone else made changes before you but yourchanges were successfully "
+"Someone else made changes before you but your changes were successfully "
 "merged."
 msgstr "有其他人在你之前先做了修改，但是你做的修改也成功地一起合併了。"
 
